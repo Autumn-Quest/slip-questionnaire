@@ -24,8 +24,7 @@ ishii.yoshiaki.nc（アットマーク）st.kitasato-u.ac.jp<br>
 あらかじめご了承のうえ、ご利用ください。<br>
 
 <hr class="section-divider">
-<p class="note">
-※利用方法に関する注意事項※
+<b>※利用方法に関する注意事項※</b><br>
 </div>
 <p class="note">
 <b>※学習者以外の方でご利用になる方は必ずお読みください※</b><br>
