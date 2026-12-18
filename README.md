@@ -44,9 +44,7 @@ ishii.yoshiaki.nc（アットマーク）st.kitasato-u.ac.jp<br>
 ※ 紙版のアンケート本体 (Ishii, Y. (2025)を参照) は別途定めるライセンス（CC BY 4.0）に従います。<br>
 </p>
 <hr class="section-divider">
-
-<div class="reference">
-  <h2>Reference</h2>
+<b>Reference</b>
 Anderson, J. R. (1995). Cognitive psychology and its implications (4th ed.). W. H. Freeman and Company.<br>
 Aryadoust, V., Goh, C. C. M. & Lee, O. K. (2012).Developing and validating an academic listening questionnaire.
 Psychological Test and Assessment Modeling 54(3), 227–256.<br>
@@ -122,3 +120,4 @@ Wenden, A. (1985). Learner strategies. TESOL Newsletter 19(5), 1, 4–5, 7.<br>
 Wenden, A. (1986). Incorporating learner training in the classroom. System 14(3), 315–325.<br>
 Zhang, Z., & Zhang, L. J. (2011). Developing a listening comprehension problem scale for university students’metacognitive awareness. The Journal of Asia TEFL 8(3), 161–189.<br>
 Zur, S. (2020). EFL students’ English listening comprehension problem: a study of English teacher education program. Advances in Social Sciences Research Journal 7(1), 268–273.<br>
+</p>
