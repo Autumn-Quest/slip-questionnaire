@@ -25,6 +25,7 @@ ishii.yoshiaki.nc（アットマーク）st.kitasato-u.ac.jp<br>
 
 <hr class="section-divider">
 <b>※利用方法に関する注意事項※</b><br>
+<hr class="section-divider">
 <p class="note">
 <b>※学習者以外の方でご利用になる方は必ずお読みください※</b><br>
 <br>
