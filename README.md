@@ -44,7 +44,8 @@ ishii.yoshiaki.nc（アットマーク）st.kitasato-u.ac.jp<br>
 ※ 紙版のアンケート本体 (Ishii, Y. (2025)を参照) は別途定めるライセンス（CC BY 4.0）に従います。<br>
 </p>
 <hr class="section-divider">
-<b>Reference</b>
+<b>Reference</b><br>
+<br>
 Anderson, J. R. (1995). Cognitive psychology and its implications (4th ed.). W. H. Freeman and Company.<br>
 Aryadoust, V., Goh, C. C. M. & Lee, O. K. (2012).Developing and validating an academic listening questionnaire.
 Psychological Test and Assessment Modeling 54(3), 227–256.<br>
